@@ -1,0 +1,9 @@
+{
+  "tables": {
+    "users": {
+      "name": "users",
+      "path": "data/users.data",
+      "createdAt": "2026-01-17T10:43:10.099Z"
+    }
+  }
+}

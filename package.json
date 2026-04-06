@@ -1,0 +1,22 @@
+{
+  "name": "btree-storage-engine",
+  "version": "0.1.0",
+  "description": "A modular B+tree storage engine with WAL support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "start": "npx tsx src/main.ts"
+  },
+  "keywords": ["btree", "database", "storage-engine", "wal"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
